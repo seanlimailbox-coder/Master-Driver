@@ -4,8 +4,8 @@
 
 ## Download
 
-- **Latest release:** [Master Driver 1.0.2 (`MasterDriver-MaxForLive-v1.0.2.zip`)](https://github.com/seanlimailbox-coder/Master-Driver/releases/tag/v1.0.2) — ~2.6 MB
-- **SHA-256:** `eb23d655a4005851393dc0e9268b1fa7614b48afbb7135bc5844d16decad01be`
+- **Latest release:** [Master Driver 1.0.3 (`MasterDriver-MaxForLive-v1.0.3.zip`)](https://github.com/seanlimailbox-coder/Master-Driver/releases/tag/v1.0.3) — ~2.6 MB
+- **SHA-256:** `b73a724b77f4a15de2a1b0973cadbd593d9f89adbc1bc5a0d3d714e322dc4cad`
 - **Platforms:** Self-contained cross-platform `.amxd` device with universal macOS (Apple silicon + Intel) and Windows x64 externals.
 
 ## Features
@@ -23,7 +23,7 @@ Includes **12 tagged Ableton Live 12 `.adv` presets**:
 
 ## Installation
 
-Extract `MasterDriver-MaxForLive-v1.0.2.zip` and copy the **`Master Driver`** folder into your Ableton User Library:
+Unzip `MasterDriver-MaxForLive-v1.0.3.zip` and copy the **`Master Driver`** folder into your Ableton User Library:
 
 - **macOS:** `~/Music/Ableton/User Library/Presets/Audio Effects/Max Audio Effect/Master Driver/`
 - **Windows:** `%USERPROFILE%\Documents\Ableton\User Library\Presets\Audio Effects\Max Audio Effect\Master Driver\`
